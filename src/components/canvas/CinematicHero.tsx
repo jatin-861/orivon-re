@@ -396,15 +396,15 @@ export const CinematicHero = () => {
       {/* Identity / Value / CTA / Proof / Product Preview */}
       <div className="relative z-10 px-6 sm:px-12 pb-16 sm:pb-24 pt-6 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
         <div className="lg:col-span-7 hero-element flex flex-col gap-6">
-          <p className="font-sans text-2xl text-foreground/90 font-semibold max-w-xl">
-            We are a specialized product engineering studio. We architect and build custom software,
-            scalable web applications, and AI-driven business automation for ambitious companies.
+          <p className="text-xs tracking-[0.12em] font-mono text-foreground/75 uppercase">
+            Website development in Ahmedabad
           </p>
-
-          <p className="font-sans text-xl text-muted-foreground leading-relaxed max-w-xl">
-            From first technical brief to production deployment, we replace manual workflows with
-            robust digital infrastructure. We operate on a senior-only engineering model—meaning no
-            account managers, no junior hand-offs, and fixed-scope delivery.
+          <p className="font-sans text-2xl text-foreground/90 font-semibold max-w-xl">
+            Your work speaks for itself. Your website should too.
+          </p>
+          <p className="font-sans text-2xl text-foreground/90 font-semibold max-w-xl">
+            Professional websites for manufacturers and established businesses in Ahmedabad and across
+            Gujarat.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 mt-2">
